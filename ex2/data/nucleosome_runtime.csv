@@ -1,0 +1,10 @@
+MD Simulation Performance: Nucleosome
+Number of CPU Cores
+Runtime (s)
+CPU_Cores,Baseline,Optimization_1,Optimization_2
+1,960,800,640
+2,520,430,340
+4,290,240,180
+8,170,130,100
+16,120,90,60
+32,100,80,50

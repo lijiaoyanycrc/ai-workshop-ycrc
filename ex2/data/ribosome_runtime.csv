@@ -1,0 +1,11 @@
+MD Simulation Performance: Ribosome
+Number of CPU Cores
+Runtime (s)
+CPU_Cores,Baseline,Optimization_1,Optimization_2
+1,12800,10600,8600
+2,6800,5600,4500
+4,3650,2980,2350
+8,1980,1600,1260
+16,1100,880,680
+32,650,510,390
+64,420,320,240
