@@ -17,7 +17,7 @@ axes.grid: False
 savefig.dpi: 300
 savefig.transparent: True
 savefig.bbox: standard
-pdf.fonttype: 42
+savefig.format: png
 
 # Legend style
 legend.loc: upper right
@@ -32,3 +32,7 @@ legend.labelspacing: 0.5
 legend.borderaxespad: 0.5
 legend.numpoints: 1
 legend.columnspacing: 1.5
+
+# Ideal Scaling reference (set per line in generated code, not globally):
+# color="#808080", linestyle=":", linewidth=1.5, marker="None"
+# label="Ideal Scaling"; append last in legend.

@@ -1,4 +1,4 @@
-MD Simulation Performance: Nucleosome
+Simulation Performance: Nucleosome
 Number of CPU Cores
 Runtime (s)
 CPU_Cores,Baseline,Optimization_1,Optimization_2
