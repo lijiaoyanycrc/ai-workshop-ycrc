@@ -27,7 +27,7 @@ The data includes blank values and missing dates on purpose. See [data/README.md
 Start Claude Code **in this folder** so it finds the skill:
 
 ```bash
-cd ex5-temperature
+cd ex5-research-project
 claude
 ```
 
