@@ -2,7 +2,7 @@
 
 This repo provides the hands-on exercises for the workshop on using coding agents for research computing. Each folder is a self-contained exercise with its own README containing detailed instructions.
 
-| Exercise&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Description |
+| Exercise&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Description |
 |---|---|
 | [ex1-slurm](ex1-slurm/) | **Troubleshooting a Slurm job**<br>Asking the agent to read the output and error logs of a failed batch job, explain why it failed, and propose a fix |
 | [ex2-permission](ex2-permission/) | **Understanding permission modes**<br>Switching permission modes and deciding when the agent should ask before editing files or running commands |
@@ -31,15 +31,11 @@ This repo provides the hands-on exercises for the workshop on using coding agent
    salloc --partition=agent --time=04:00:00 --mem=8G
    ```
 
-4. Once the session starts on the compute node, change into an exercise folder and launch Claude Code:
+4. When the session starts on the compute node, change into the exercise folder you want to work on and launch Claude Code:
 
    ```bash
-   cd ex1-slurm
+   cd <exercise-folder>
    claude
    ```
 
-   Then follow the README in that folder. To move to another exercise, exit Claude Code (`/exit`), `cd` into the next folder, and run `claude` again.
-
-> **Important:** Always start Claude Code **from inside the exercise folder**. Exercises 4 and 5 include a skill stored in the folder's own `.claude/skills/` directory, and Claude Code only finds it when started there.
-
-> **Note:** The compute node session ends after 4 hours or when you close the terminal. To continue, repeat steps 2–4.
+   Then follow the README in that folder. To switch exercises, exit Claude Code with `/exit` and repeat this step in the next folder.

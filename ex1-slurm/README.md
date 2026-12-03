@@ -1,13 +1,11 @@
 # Exercise 1: Troubleshooting a Slurm job
 
-A short Python analysis was submitted as a batch job on the YCRC cluster, and it failed. Use Claude Code to read the job's logs, find out why it failed, and propose a fix. You do not need to submit any jobs: the batch script and the logs from the failed run are provided.
-
-## Files
+A Python analysis was submitted as a batch job, and it failed. Ask the agent to read the job's logs, find out why it failed, and propose a fix. You do not need to submit any jobs: the batch script and the logs from the failed run are provided.
 
 | File | Description |
 |---|---|
-| [slurm.sh](slurm.sh) | Batch script that requested 1 CPU, 1 GB of memory and 5 minutes on the `devel` partition, loaded `miniconda`, and ran the analysis |
-| [analysis.py](analysis.py) | Short NumPy script that prints the mean, standard deviation and maximum of a few measurements |
+| [slurm.sh](slurm.sh) | Batch script that loaded `miniconda`, and ran the analysis |
+| [analysis.py](analysis.py) | NumPy script that prints the mean, standard deviation and maximum of a few measurements |
 | [job-33118709.out](job-33118709.out) | Standard output from the failed run |
 | [job-33118709.err](job-33118709.err) | Error output from the failed run |
 
