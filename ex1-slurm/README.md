@@ -1,4 +1,4 @@
-# Exercise 1: Slurm batch job
+# Exercise 1: Troubleshooting a Slurm job
 
 Run a short Python analysis as a batch job on the YCRC cluster, then use Claude Code to diagnose and fix a failing job.
 

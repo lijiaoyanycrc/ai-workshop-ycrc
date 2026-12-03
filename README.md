@@ -1,12 +1,18 @@
-# AI Workshop: Hands-on Exercises (YCRC)
+# Workshop: AI Agents on Yale Clusters
 
-Exercises for the Yale Center for Research Computing (YCRC) workshop on using AI coding assistants for research computing. Each folder is a self-contained exercise with its own README containing detailed instructions.
+This repo provides the hands-on exercises for the workshop on using coding agents for research computing. The exercises build on each other, from troubleshooting a single cluster job to running a research project with an agent.
 
-| Exercise | Topic | You will practice |
-|---|---|---|
-| [ex1-slurm](ex1-slurm/) | Running Python on the cluster with Slurm | Submitting a batch job, reading its output and error logs, and fixing a failing job |
-| [ex2-skill](ex2-skill/) | Plotting scientific figures with a skill | Using a project skill to make consistent, publication-style plots |
-| [ex3-temperature](ex3-temperature/) | Analyzing a larger dataset with the assistant of an agent | Planning an analysis, handling missing data, aggregating time series, and auditing results |
+Each folder is a self-contained exercise with its own README containing detailed instructions.
+
+## Exercises
+
+| # | Exercise | Topic | You will practice |
+|---|---|---|---|
+| 1 | [ex1-slurm](ex1-slurm/) | Troubleshooting a Slurm job | Submitting a batch job, reading its output and error logs, and asking the agent to diagnose and fix the failure |
+| 2 | [ex2-permission](ex2-permission/) | Understanding permission modes | Switching permission modes and deciding when the agent should ask before editing files or running commands |
+| 3 | [ex3-prompt](ex3-prompt/) | Writing descriptive prompts | Comparing the results of a vague prompt and a detailed one, and seeing how context, constraints and the expected output change the result |
+| 4 | [ex4-skill](ex4-skill/) | Plotting scientific figures with a skill | Using a project skill to make consistent, publication-style plots |
+| 5 | [ex5-temperature](ex5-temperature/) | Running a research project with an agent | Working with an agent on 30 years of daily temperature data, in two parts:<br>**Part 1, data cleaning:** finding missing values, missing dates and anomalies, without changing the source data<br>**Part 2, data analysis:** planning the analysis, summarizing the data by week, month, season and year, plotting the results, and checking the calculations |
 
 ## Prerequisites
 
@@ -14,22 +20,32 @@ Exercises for the Yale Center for Research Computing (YCRC) workshop on using AI
 
 ## Getting started
 
-Clone the repository:
+1. Log in to Bouchet and clone the repository:
 
-```bash
-git clone <repo-url> ai-workshop-ycrc
-cd ai-workshop-ycrc
-```
+   ```bash
+   git clone https://github.com/ycrc/workshop_agenticAI.git
+   cd workshop_agenticAI
+   ```
 
-Then open an exercise folder and follow its README.
+2. Allocate a compute node on the `agent` partition (4 hours, 8 GB of memory):
 
-> **Important:** The skills for ex2 and ex3 are stored in each exercise's own `.claude/skills/` folder. Start Claude Code **from inside the exercise folder** (for example `cd ex2-skill && claude`) so it can find the skill.
+   ```bash
+   salloc --partition=agent --time=04:00:00 --mem=8G
+   ```
 
-## Repository layout
+3. Once the session starts on the compute node, load the agent module:
 
-```
-ai-workshop-ycrc/
-├── ex1-slurm/          # Slurm batch job exercise
-├── ex2-skill/          # Figure plotting skill exercise
-└── ex3-temperature/    # Temperature analysis skill exercise
-```
+   ```bash
+   module load local-coding-agents
+   ```
+
+4. Change into an exercise folder and launch Claude Code:
+
+   ```bash
+   cd ex1-slurm
+   claude
+   ```
+
+   Then follow the README in that folder.
+
+> **Important:** Always start Claude Code **from inside the exercise folder**. Exercises 4 and 5 include a skill stored in the folder's own `.claude/skills/` directory, and Claude Code only finds it when started there.

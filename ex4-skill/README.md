@@ -1,6 +1,6 @@
-# Exercise 2: Figure plotting skill
+# Exercise 4: Plotting scientific figures with a skill
 
-Use a Claude Code skill to make consistent, publication-style plots of simulation benchmark data.
+Use a Claude Code skill to make consistent, publication-style plots of simulation benchmark data. A skill stores detailed instructions, like the descriptive prompt in Exercise 3, so the agent applies them every time without you repeating them.
 
 ## Files
 
@@ -23,10 +23,10 @@ Use a Claude Code skill to make consistent, publication-style plots of simulatio
 
 ## Task
 
-1. Start Claude Code in this folder:
+1. Start Claude Code **in this folder** so it finds the skill:
 
    ```bash
-   cd ex2-skill
+   cd ex4-skill
    claude
    ```
 
@@ -41,3 +41,5 @@ Use a Claude Code skill to make consistent, publication-style plots of simulatio
    - The legend order is Baseline, Optimization 1, Optimization 2, then Ideal Scaling.
    - The x-axis is base-2 logarithmic with ticks at the core counts in the data.
    - A gray dotted `Ideal Scaling` reference line is included.
+
+4. Compare the ribosome figure with the ones you made in Exercise 3. A short prompt plus the skill should match or improve on the descriptive prompt.
