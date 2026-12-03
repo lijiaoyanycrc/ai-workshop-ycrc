@@ -1,0 +1,28 @@
+# General research figure style
+figure.figsize : 8, 6
+figure.dpi : 100
+figure.facecolor : none
+font.family : sans-serif
+font.sans-serif : Arial, DejaVu Sans
+font.size : 12
+font.weight : normal
+axes.titlesize : 16
+axes.titleweight : normal
+axes.labelsize : 14
+axes.labelweight : normal
+axes.facecolor : none
+axes.linewidth : 1.2
+axes.spines.top : False
+axes.spines.right : False
+axes.grid : False
+lines.linewidth : 2
+lines.markersize : 6
+xtick.labelsize : 12
+ytick.labelsize : 12
+xtick.direction : out
+ytick.direction : out
+legend.fontsize : 12
+legend.frameon : False
+legend.loc : upper right
+savefig.dpi : 300
+savefig.transparent : True
