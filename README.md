@@ -8,7 +8,7 @@ This repo provides the hands-on exercises for the workshop on using coding agent
 | [ex2-permission](ex2-permission/) | **Understanding permission modes**<br>Switching permission modes and deciding when the agent should ask before editing files or running commands |
 | [ex3-prompt](ex3-prompt/) | **Writing descriptive prompts**<br>Comparing the results of a vague prompt and a detailed one, and seeing how context, constraints and the expected output change the result |
 | [ex4-skill](ex4-skill/) | **Plotting scientific figures with a skill**<br>Using a project skill to make consistent, publication-style plots |
-| [ex5-research-project](ex5-research-project/) | **Running a research project with an agent**<br>Working with an agent on 30 years of daily temperature data, in two parts:<br>*Part 1, data cleaning:* finding missing values, missing dates and anomalies, without changing the source data<br>*Part 2, data analysis:* planning the analysis, summarizing the data by week, month, season and year, plotting the results, and checking the calculations |
+| [ex5-research-project](ex5-research-project/) | **Running a research project with an agent**<br>Working with an agent to clean, analyze and plot 30 years of daily temperature data |
 
 ## Getting started
 
