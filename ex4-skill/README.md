@@ -2,8 +2,6 @@
 
 Use a Claude Code skill to make consistent, publication-style plots of simulation benchmark data. A skill stores detailed instructions, like the descriptive prompt in Exercise 3, so the agent applies them every time without you repeating them.
 
-## Files
-
 | File | Description |
 |---|---|
 | [.claude/skills/figure-plotting/SKILL.md](.claude/skills/figure-plotting/SKILL.md) | Plotting rules: 8×6 inch canvas, colorblind-friendly colors, line and marker styles, legend layout, and an ideal-scaling reference line |

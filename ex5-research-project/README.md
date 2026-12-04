@@ -5,8 +5,6 @@ Work through a two-part project on 30 years of daily temperature data with the h
 - **Part 1: Data cleaning.** Check the data and document its problems before any analysis.
 - **Part 2: Data analysis.** Plan and run the analysis, then audit the results.
 
-## Files
-
 | File | Description |
 |---|---|
 | [.claude/skills/temperature-plotting/SKILL.md](.claude/skills/temperature-plotting/SKILL.md) | Project workflow: unit checks, data-quality checks, weekly/monthly/seasonal/annual aggregation, handling of gaps, figure styles and audit steps |
